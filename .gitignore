@@ -1,0 +1,18 @@
+# Secrets & local config — never commit
+.env
+.env.*
+!.env.example
+config.php
+*.pem
+*.key
+*.p12
+id_rsa*
+credentials*
+*secret*
+# Runtime / demo data
+storage/*.sqlite
+storage/*.db
+*.log
+# Dependencies / build
+vendor/
+node_modules/

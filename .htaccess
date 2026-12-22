@@ -1,0 +1,5 @@
+# If docroot cannot be set to public/, route everything there and block internals.
+RewriteEngine On
+RewriteRule ^(app|config\.php|database|storage|tests|install)(/|$) - [F,L]
+RewriteRule ^$ public/index.php [L]
+RewriteRule ^((?!public/).*)$ public/$1 [L]
